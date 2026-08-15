@@ -21,7 +21,7 @@ I am passionate about building modern, fast, and user-friendly web applications.
 
 ### 🌟 Featured Project
 
-- **[SNBUD Website]([https://your-live-link-here.com](https://www.snbud.in.ua))** — A fully functional production-ready web application built for a construction company. 
+- **[SNBUD Website](https://your-live-link-here.com](https://www.snbud.in.ua)** — A fully functional production-ready web application built for a construction company. 
   - **What it does:** Showcases company services and handles client project inquiries in real-time.
   - **Tech Stack:** React, HTML5, CSS3, Node.js, and Telegram Bot API.
   - **Highlight:** Engineered with a custom automated Telegram bot integration that instantly delivers client leads directly to the company's management chat. Currently active and utilized in production.
